@@ -69,6 +69,7 @@
 | [GodMode](https://godmode.space/) | 一款类AutoGPT的Web UI实现，需要自带Key |
 | [BookAI](https://www.bookai.chat/) | 可以自己添加书籍，问任何书里的内容 |
 | [Gamma](https://gamma.app/) | 一个演示文稿生成平台，再也无需手工从零开始做PPT |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 
 ### GPT系列 - 行业应用
